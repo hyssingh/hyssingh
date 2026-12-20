@@ -1,158 +1,156 @@
+ <!-- 
+  SHANI SINGH | GITHUB PROFILE README
+  Replace hyyssingh if your GitHub username is different.
+-->
 
+<div align="center">
 
-\<!-- ===================================================== -->
+# 👋 Hey, I'm Shani Singh
 
-\<!--                  PROFILE HEADER                       -->
+### B.Tech CSE Final Year Student | AI & Cybersecurity Enthusiast
 
-\<!-- ===================================================== -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+RAG+Applications;Exploring+Cybersecurity+%26+AI;Creating+AI-Powered+Automation;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
 
-\<div align="center">
+<p>
+  <img src="https://komarev.com/ghpvc/?username=hyyssingh&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/hyyssingh?label=Followers&style=flat&color=blue" alt="GitHub followers" />
+</p>
 
-# 👋 Hi, I'm Shani Singh
-
-### B.Tech CSE Final Year | AI Developer | Cybersecurity Enthusiast
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF5A4E&center=true&vCenter=true&width=650&lines=Building+Intelligent+RAG+Applications;Exploring+Cybersecurity;Developing+AI+Automation+Solutions;Turning+Ideas+Into+Real+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&duration=3000\&pause=1000\&color=FF5A4E\&center=true\&vCenter=true\&width=650\&lines=Building+Intelligent+RAG+Applications;Exploring+Cybersecurity;Developing+AI+Automation+Solutions;Turning+Ideas+Into+Real+Projects)" alt="Typing SVG" />
-
-\<p>   \<img src="[https://img.shields.io/badge/Focus-AI%20%26%20RAG-FF5A4E?style=for-the-badge](https://img.shields.io/badge/Focus-AI%20%26%20RAG-FF5A4E?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Interest-Cybersecurity-FF5A4E?style=for-the-badge](https://img.shields.io/badge/Interest-Cybersecurity-FF5A4E?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Building-AI%20Automation-FF5A4E?style=for-the-badge](https://img.shields.io/badge/Building-AI%20Automation-FF5A4E?style=for-the-badge)" /> \</p>
-
-
-\
-
-
-\</div>
+</div>
 
 ---
 
 ## 🚀 About Me
 
-I'm a final-year Computer Science Engineering student passionate about building practical solutions using Artificial Intelligence, automation, and cybersecurity.
+Hey! I'm **Shani Singh**, a final-year B.Tech Computer Science and Engineering student passionate about building intelligent applications and exploring emerging technologies.
 
 - 🔭 Currently working on **RAG (Retrieval-Augmented Generation) Applications**
-- 🌱 Exploring **Cybersecurity, AI Automation & Intelligent Systems**
-- 🤖 Interested in building AI-powered applications and automated workflows.
-- 👯 Open to collaborating on **AI, RAG & Automation Projects**
-- 💬 Ask me about **Python, AI Automation, RAG & Cybersecurity**
-- 📫 Reach me at [**hyyssingh@gmail.com**](mailto\:hyyssingh@gmail.com)
-
-> *Learning continuously. Building consistently. Innovating fearlessly.*
+- 🌱 Currently learning **Cybersecurity, AI & Intelligent Automation**
+- 🤖 Interested in **Generative AI, LLMs, RAG and AI Agents**
+- 👯 Looking to collaborate on **AI Automation and Open Source Projects**
+- 💬 Ask me about **Python, AI Automation, RAG and Cybersecurity**
+- 🎯 Goal: Build impactful solutions using AI and technology.
+- 📫 Reach me at: **hyyssingh@gmail.com**
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Languages & Technologies
 
-### Languages
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,js,scala,bash" />
+</p>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,c,cpp,js,scala,bash&theme=dark](https://skillicons.dev/icons?i=python,c,cpp,js,scala,bash\&theme=dark)" />
-\</p>
+### Web Development & Frameworks
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,django,flask,laravel" />
+</p>
 
-### AI, Data & Backend
+### AI, Data & Automation
+<p>
+  <img src="https://skillicons.dev/icons?i=python,mongodb,mysql" />
+</p>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=django,flask,nodejs,react,mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=django,flask,nodejs,react,mongodb,mysql\&theme=dark)" />
-\</p>
+### Cloud, DevOps & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,git,linux,figma,arduino" />
+</p>
 
-### Cloud, DevOps & Development
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=aws,gcp,docker,git,linux,arduino&theme=dark](https://skillicons.dev/icons?i=aws,gcp,docker,git,linux,arduino\&theme=dark)" />
-\</p>
-
-### Design & Testing
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=figma,ps,ai,html,css&theme=dark](https://skillicons.dev/icons?i=figma,ps,ai,html,css\&theme=dark)" />
-\</p>
+### Other Tools
+<p>
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
+</p>
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=udaysharmadev&show_icons=true&hide_border=true&bg_color=141B2D&title_color=FF5A4E&text_color=F4F1EA&icon_color=FF5A4E&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=udaysharmadev\&show_icons=true\&hide_border=true\&bg_color=141B2D\&title_color=FF5A4E\&text_color=F4F1EA\&icon_color=FF5A4E\&include_all_commits=true)" />
+### 📈 GitHub Statistics
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=udaysharmadev&layout=compact&hide_border=true&bg_color=141B2D&title_color=FF5A4E&text_color=F4F1EA](https://github-readme-stats.vercel.app/api/top-langs/?username=udaysharmadev\&layout=compact\&hide_border=true\&bg_color=141B2D\&title_color=FF5A4E\&text_color=F4F1EA)" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hyyssingh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Shani's GitHub Stats" />
 
-\</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hyyssingh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
 
----
+### 🔥 Contribution Streak
 
-## 🔥 Contribution Streak
+<img width="70%" src="https://streak-stats.demolab.com?user=hyyssingh&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
-\<div align="center">
+### 📅 Contribution Activity Graph
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=udaysharmadev&theme=dark&hide_border=true&background=141B2D&stroke=FF5A4E&ring=FF5A4E&fire=FF5A4E&currStreakLabel=FF5A4E&sideLabels=F4F1EA&dates=F4F1EA&currStreakNum=F4F1EA&sideNums=F4F1EA](https://streak-stats.demolab.com?user=udaysharmadev\&theme=dark\&hide_border=true\&background=141B2D\&stroke=FF5A4E\&ring=FF5A4E\&fire=FF5A4E\&currStreakLabel=FF5A4E\&sideLabels=F4F1EA\&dates=F4F1EA\&currStreakNum=F4F1EA\&sideNums=F4F1EA)" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hyyssingh&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
 
-\</div>
+### 🏆 GitHub Trophies
 
----
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=hyyssingh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
 
-## 📈 Contribution Activity Graph
-
-\<div align="center">
-
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=udaysharmadev&bg_color=141B2D&color=F4F1EA&line=FF5A4E&point=F4F1EA&area=true&hide_border=true&custom_title=Contribution%20Activity%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=udaysharmadev\&bg_color=141B2D\&color=F4F1EA\&line=FF5A4E\&point=F4F1EA\&area=true\&hide_border=true\&custom_title=Contribution%20Activity%20Graph)" />
-
-\</div>
+</div>
 
 ---
 
-## 🏆 GitHub Trophies
+## ⭐ Featured Projects
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=udaysharmadev&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=10&title_color=FF5A4E](https://github-profile-trophy.vercel.app/?username=udaysharmadev\&theme=darkhub\&no-frame=true\&no-bg=true\&column=4\&margin-w=10\&title_color=FF5A4E)" />
+<!-- 
+Replace the repository names below with your actual project repositories.
+Add or remove cards depending on your best projects.
+-->
 
-\</div>
+<a href="https://github.com/hyyssingh">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=hyyssingh&repo=YOUR_PROJECT_1&theme=tokyonight&hide_border=true" alt="Featured Project 1" />
+</a>
+<a href="https://github.com/hyyssingh">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=hyyssingh&repo=YOUR_PROJECT_2&theme=tokyonight&hide_border=true" alt="Featured Project 2" />
+</a>
 
----
-
-## ⭐ GitHub Profile Summary
-
-\<div align="center">
-
-\<img width="100%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=udaysharmadev&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=udaysharmadev\&theme=github_dark)" />
-
-\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=udaysharmadev&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=udaysharmadev\&theme=github_dark)" />
-
-\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=udaysharmadev&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=udaysharmadev\&theme=github_dark)" />
-
-\</div>
+</div>
 
 ---
 
-## 💻 Featured Projects
+## 📌 GitHub Overview
 
-\<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-AI%20%26%20RAG-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Exploring-Cybersecurity-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Building-AI%20Automation-purple?style=for-the-badge" />
+</p>
 
-\<!-- Replace these placeholders with your actual repository names -->
-
-\<a href="[https://github.com/udaysharmadev](https://github.com/udaysharmadev)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev&repo=YOUR_RAG_PROJECT_REPOSITORY&bg_color=141B2D&title_color=FF5A4E&text_color=F4F1EA&icon_color=FF5A4E&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev\&repo=YOUR_RAG_PROJECT_REPOSITORY\&bg_color=141B2D\&title_color=FF5A4E\&text_color=F4F1EA\&icon_color=FF5A4E\&hide_border=true)" /> \</a>
-
-\<a href="[https://github.com/udaysharmadev](https://github.com/udaysharmadev)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev&repo=YOUR_AI_AUTOMATION_REPOSITORY&bg_color=141B2D&title_color=FF5A4E&text_color=F4F1EA&icon_color=FF5A4E&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev\&repo=YOUR_AI_AUTOMATION_REPOSITORY\&bg_color=141B2D\&title_color=FF5A4E\&text_color=F4F1EA\&icon_color=FF5A4E\&hide_border=true)" /> \</a>
-
-\</div>
+<p align="center">
+  <img src="https://img.shields.io/github/repos/hyyssingh?style=for-the-badge&color=blue&label=Public%20Repositories" />
+  <img src="https://img.shields.io/github/stars/hyyssingh?style=for-the-badge&color=yellow&label=Stars%20Received" />
+</p>
 
 ---
 
-## 🤝 Let's Connect & Collaborate
+## 🤝 Connect With Me
 
-I'm always interested in connecting with developers, AI enthusiasts, and people who love building innovative things.
+<p align="center">
+  <a href="https://linkedin.com/in/hyyssingh/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:hyyssingh@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/hyyssingh">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-\<div align="center">
+---
 
-\<a href="[https://github.com/udaysharmadev](https://github.com/udaysharmadev)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-141B2D?style=for-the-badge&logo=github&logoColor=FF5A4E](https://img.shields.io/badge/GitHub-Follow-141B2D?style=for-the-badge\&logo=github\&logoColor=FF5A4E)" /> \</a>
+<div align="center">
 
-\<a href="[https://linkedin.com/in/hyyssingh/](https://linkedin.com/in/hyyssingh/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-141B2D?style=for-the-badge&logo=linkedin&logoColor=FF5A4E](https://img.shields.io/badge/LinkedIn-Connect-141B2D?style=for-the-badge\&logo=linkedin\&logoColor=FF5A4E)" /> \</a>
+### 💡 "Building today what inspires tomorrow."
 
-\<a href="mailto\:hyyssingh\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s%20Talk-141B2D?style=for-the-badge&logo=gmail&logoColor=FF5A4E" /> \</a>
+⭐ **If you find my work interesting, consider following me and exploring my repositories!**
 
-\<br/>\<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:09203F&height=120&section=footer" width="100%" alt="Footer" />
 
-### 💡 "Code. Create. Automate. Innovate."
-
-\<img src="[https://komarev.com/ghpvc/?username=udaysharmadev&label=Profile%20Views&color=FF5A4E&style=flat](https://komarev.com/ghpvc/?username=udaysharmadev\&label=Profile%20Views\&color=FF5A4E\&style=flat)" />
-
-\</div>
+</div>
