@@ -11,18 +11,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+RAG+Applications;Exploring+Cybersecurity+%26+AI;Creating+AI-Powered+Automation;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=hyyssingh&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/hyyssingh?label=Followers&style=flat&color=blue" alt="GitHub followers" />
-</p>
-
-</div>
-
----
-
 ## 🚀 About Me
-
-Hey! I'm **Shani Singh**, a final-year B.Tech Computer Science and Engineering student passionate about building intelligent applications and exploring emerging technologies.
 
 - 🔭 Currently working on **RAG (Retrieval-Augmented Generation) Applications**
 - 🌱 Currently learning **Cybersecurity, AI Automation**
@@ -68,16 +57,6 @@ Hey! I'm **Shani Singh**, a final-year B.Tech Computer Science and Engineering s
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-### 📈 GitHub Statistics
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hyyssingh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Shani's GitHub Stats" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hyyssingh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
-
 ### 🔥 Contribution Streak
 
 <img width="70%" src="https://streak-stats.demolab.com?user=hyyssingh&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
@@ -111,23 +90,6 @@ Add or remove cards depending on your best projects.
 </a>
 
 </div>
-
----
-
-## 📌 GitHub Overview
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20RAG-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Exploring-Cybersecurity-red?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Building-AI%20Automation-purple?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/repos/hyyssingh?style=for-the-badge&color=blue&label=Public%20Repositories" />
-  <img src="https://img.shields.io/github/stars/hyyssingh?style=for-the-badge&color=yellow&label=Stars%20Received" />
-</p>
-
----
 
 ## 🤝 Connect With Me
 
