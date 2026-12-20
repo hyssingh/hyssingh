@@ -7,7 +7,7 @@
 
 # 👋 Hey, I'm Shani Singh
 
-### B.Tech CSE Final Year Student | AI & Cybersecurity Enthusiast
+### B.Tech CSE Final Year Student | Cybersecurity | AI Automation
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+RAG+Applications;Exploring+Cybersecurity+%26+AI;Creating+AI-Powered+Automation;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
 
