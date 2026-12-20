@@ -1,21 +1,158 @@
-<h1 align="center">Hi 👋, I'm Shani Singh</h1>
-<h3 align="center">B.Tech CSE Final Year | Building Rag Application, Cybersecurity & AI Automation. AI Automation</h3>
 
-- 🔭 I’m currently working on **RAG Application**
 
-- 🌱 I’m currently learning **Cybersecurity & AI Automation**
+\<!-- ===================================================== -->
 
-- 👯 I’m looking to collaborate on **AI Automaton**
+\<!--                  PROFILE HEADER                       -->
 
-- 💬 Ask me about **Cybersecurity & AI automation Build**
+\<!-- ===================================================== -->
 
-- 📫 How to reach me **hyyssingh@gmail.com**
+\<div align="center">
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/linkedin.com/in/hyyssingh/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin.com/in/hyyssingh/" height="30" width="40" /></a>
-</p>
+# 👋 Hi, I'm Shani Singh
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.scala-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="scala" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+### B.Tech CSE Final Year | AI Developer | Cybersecurity Enthusiast
 
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=FF5A4E&center=true&vCenter=true&width=650&lines=Building+Intelligent+RAG+Applications;Exploring+Cybersecurity;Developing+AI+Automation+Solutions;Turning+Ideas+Into+Real+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&duration=3000\&pause=1000\&color=FF5A4E\&center=true\&vCenter=true\&width=650\&lines=Building+Intelligent+RAG+Applications;Exploring+Cybersecurity;Developing+AI+Automation+Solutions;Turning+Ideas+Into+Real+Projects)" alt="Typing SVG" />
+
+\<p>   \<img src="[https://img.shields.io/badge/Focus-AI%20%26%20RAG-FF5A4E?style=for-the-badge](https://img.shields.io/badge/Focus-AI%20%26%20RAG-FF5A4E?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Interest-Cybersecurity-FF5A4E?style=for-the-badge](https://img.shields.io/badge/Interest-Cybersecurity-FF5A4E?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Building-AI%20Automation-FF5A4E?style=for-the-badge](https://img.shields.io/badge/Building-AI%20Automation-FF5A4E?style=for-the-badge)" /> \</p>
+
+
+\
+
+
+\</div>
+
+---
+
+## 🚀 About Me
+
+I'm a final-year Computer Science Engineering student passionate about building practical solutions using Artificial Intelligence, automation, and cybersecurity.
+
+- 🔭 Currently working on **RAG (Retrieval-Augmented Generation) Applications**
+- 🌱 Exploring **Cybersecurity, AI Automation & Intelligent Systems**
+- 🤖 Interested in building AI-powered applications and automated workflows.
+- 👯 Open to collaborating on **AI, RAG & Automation Projects**
+- 💬 Ask me about **Python, AI Automation, RAG & Cybersecurity**
+- 📫 Reach me at [**hyyssingh@gmail.com**](mailto\:hyyssingh@gmail.com)
+
+> *Learning continuously. Building consistently. Innovating fearlessly.*
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Languages
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,c,cpp,js,scala,bash&theme=dark](https://skillicons.dev/icons?i=python,c,cpp,js,scala,bash\&theme=dark)" />
+\</p>
+
+### AI, Data & Backend
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=django,flask,nodejs,react,mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=django,flask,nodejs,react,mongodb,mysql\&theme=dark)" />
+\</p>
+
+### Cloud, DevOps & Development
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=aws,gcp,docker,git,linux,arduino&theme=dark](https://skillicons.dev/icons?i=aws,gcp,docker,git,linux,arduino\&theme=dark)" />
+\</p>
+
+### Design & Testing
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=figma,ps,ai,html,css&theme=dark](https://skillicons.dev/icons?i=figma,ps,ai,html,css\&theme=dark)" />
+\</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=udaysharmadev&show_icons=true&hide_border=true&bg_color=141B2D&title_color=FF5A4E&text_color=F4F1EA&icon_color=FF5A4E&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=udaysharmadev\&show_icons=true\&hide_border=true\&bg_color=141B2D\&title_color=FF5A4E\&text_color=F4F1EA\&icon_color=FF5A4E\&include_all_commits=true)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=udaysharmadev&layout=compact&hide_border=true&bg_color=141B2D&title_color=FF5A4E&text_color=F4F1EA](https://github-readme-stats.vercel.app/api/top-langs/?username=udaysharmadev\&layout=compact\&hide_border=true\&bg_color=141B2D\&title_color=FF5A4E\&text_color=F4F1EA)" />
+
+\</div>
+
+---
+
+## 🔥 Contribution Streak
+
+\<div align="center">
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=udaysharmadev&theme=dark&hide_border=true&background=141B2D&stroke=FF5A4E&ring=FF5A4E&fire=FF5A4E&currStreakLabel=FF5A4E&sideLabels=F4F1EA&dates=F4F1EA&currStreakNum=F4F1EA&sideNums=F4F1EA](https://streak-stats.demolab.com?user=udaysharmadev\&theme=dark\&hide_border=true\&background=141B2D\&stroke=FF5A4E\&ring=FF5A4E\&fire=FF5A4E\&currStreakLabel=FF5A4E\&sideLabels=F4F1EA\&dates=F4F1EA\&currStreakNum=F4F1EA\&sideNums=F4F1EA)" />
+
+\</div>
+
+---
+
+## 📈 Contribution Activity Graph
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=udaysharmadev&bg_color=141B2D&color=F4F1EA&line=FF5A4E&point=F4F1EA&area=true&hide_border=true&custom_title=Contribution%20Activity%20Graph](https://github-readme-activity-graph.vercel.app/graph?username=udaysharmadev\&bg_color=141B2D\&color=F4F1EA\&line=FF5A4E\&point=F4F1EA\&area=true\&hide_border=true\&custom_title=Contribution%20Activity%20Graph)" />
+
+\</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=udaysharmadev&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=10&title_color=FF5A4E](https://github-profile-trophy.vercel.app/?username=udaysharmadev\&theme=darkhub\&no-frame=true\&no-bg=true\&column=4\&margin-w=10\&title_color=FF5A4E)" />
+
+\</div>
+
+---
+
+## ⭐ GitHub Profile Summary
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=udaysharmadev&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=udaysharmadev\&theme=github_dark)" />
+
+\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=udaysharmadev&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=udaysharmadev\&theme=github_dark)" />
+
+\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=udaysharmadev&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=udaysharmadev\&theme=github_dark)" />
+
+\</div>
+
+---
+
+## 💻 Featured Projects
+
+\<div align="center">
+
+\<!-- Replace these placeholders with your actual repository names -->
+
+\<a href="[https://github.com/udaysharmadev](https://github.com/udaysharmadev)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev&repo=YOUR_RAG_PROJECT_REPOSITORY&bg_color=141B2D&title_color=FF5A4E&text_color=F4F1EA&icon_color=FF5A4E&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev\&repo=YOUR_RAG_PROJECT_REPOSITORY\&bg_color=141B2D\&title_color=FF5A4E\&text_color=F4F1EA\&icon_color=FF5A4E\&hide_border=true)" /> \</a>
+
+\<a href="[https://github.com/udaysharmadev](https://github.com/udaysharmadev)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev&repo=YOUR_AI_AUTOMATION_REPOSITORY&bg_color=141B2D&title_color=FF5A4E&text_color=F4F1EA&icon_color=FF5A4E&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev\&repo=YOUR_AI_AUTOMATION_REPOSITORY\&bg_color=141B2D\&title_color=FF5A4E\&text_color=F4F1EA\&icon_color=FF5A4E\&hide_border=true)" /> \</a>
+
+\</div>
+
+---
+
+## 🤝 Let's Connect & Collaborate
+
+I'm always interested in connecting with developers, AI enthusiasts, and people who love building innovative things.
+
+\<div align="center">
+
+\<a href="[https://github.com/udaysharmadev](https://github.com/udaysharmadev)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-141B2D?style=for-the-badge&logo=github&logoColor=FF5A4E](https://img.shields.io/badge/GitHub-Follow-141B2D?style=for-the-badge\&logo=github\&logoColor=FF5A4E)" /> \</a>
+
+\<a href="[https://linkedin.com/in/hyyssingh/](https://linkedin.com/in/hyyssingh/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-141B2D?style=for-the-badge&logo=linkedin&logoColor=FF5A4E](https://img.shields.io/badge/LinkedIn-Connect-141B2D?style=for-the-badge\&logo=linkedin\&logoColor=FF5A4E)" /> \</a>
+
+\<a href="mailto\:hyyssingh\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s%20Talk-141B2D?style=for-the-badge&logo=gmail&logoColor=FF5A4E" /> \</a>
+
+\<br/>\<br/>
+
+### 💡 "Code. Create. Automate. Innovate."
+
+\<img src="[https://komarev.com/ghpvc/?username=udaysharmadev&label=Profile%20Views&color=FF5A4E&style=flat](https://komarev.com/ghpvc/?username=udaysharmadev\&label=Profile%20Views\&color=FF5A4E\&style=flat)" />
+
+\</div>
