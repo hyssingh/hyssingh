@@ -25,7 +25,7 @@
 Hey! I'm **Shani Singh**, a final-year B.Tech Computer Science and Engineering student passionate about building intelligent applications and exploring emerging technologies.
 
 - 🔭 Currently working on **RAG (Retrieval-Augmented Generation) Applications**
-- 🌱 Currently learning **Cybersecurity, AI & Intelligent Automation**
+- 🌱 Currently learning **Cybersecurity, AI Automation**
 - 🤖 Interested in **Generative AI, LLMs, RAG and AI Agents**
 - 👯 Looking to collaborate on **AI Automation and Open Source Projects**
 - 💬 Ask me about **Python, AI Automation, RAG and Cybersecurity**
